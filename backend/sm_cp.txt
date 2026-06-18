@@ -1,0 +1,1 @@
+C:\Users\hp\.m2\repository\org\springframework\statemachine\spring-statemachine-core\4.0.0\spring-statemachine-core-4.0.0.jar
